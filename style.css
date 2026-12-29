@@ -1004,3 +1004,258 @@ button {
     }
 
 }
+
+```css
+/* PROFESSIONAL SOCIAL MEDIA ICONS */
+
+.hero-socials {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.hero-socials a {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--white);
+    font-size: 19px;
+
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    transition: all 0.35s ease;
+}
+
+.hero-socials a:hover {
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        var(--purple),
+        var(--blue)
+    );
+
+    border-color: transparent;
+
+    transform: translateY(-7px) scale(1.1);
+
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+}
+/* =========================================
+   SKILLS CATEGORY DESIGN
+========================================= */
+
+.skills-category {
+    margin-bottom: 55px;
+}
+
+.skills-category:last-child {
+    margin-bottom: 0;
+}
+
+.skills-category-title {
+    font-family: var(--heading);
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--white);
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.skills-category-title i {
+    color: var(--blue);
+    font-size: 21px;
+}
+
+.skills-category .skill-icon {
+    color: var(--blue);
+}
+
+.skills-category .skill-card:hover .skill-icon {
+    color: var(--purple);
+    transform: scale(1.1);
+}
+
+.skill-icon {
+    transition: 0.3s ease;
+}
+.skill-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px 28px;
+    min-height: 110px;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--purple);
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.15);
+}
+
+.skill-icon {
+    font-size: 30px;
+    color: var(--blue);
+}
+
+.skill-card h3 {
+    font-size: 17px;
+    color: var(--white);
+    margin: 0;
+}
+
+.skills-progress {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 45px;
+}
+
+.skill-item {
+    width: 100%;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.skill-info h3 {
+    color: var(--white);
+    font-size: 16px;
+}
+
+.skill-info span {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background: var(--card);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: var(--progress);
+    height: 100%;
+    background: linear-gradient(90deg, var(--purple), var(--blue));
+    border-radius: 20px;
+    animation: skillLoad 1.5s ease;
+}
+
+@keyframes skillLoad {
+    from {
+        width: 0;
+    }
+    to {
+        width: var(--progress);
+    }
+}
+
+@media (max-width: 700px) {
+    .skills-progress {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+.skills-category {
+    margin-bottom: 55px;
+}
+
+.skills-category-title {
+    color: var(--white);
+    font-size: 23px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.skills-category-title i {
+    color: var(--blue);
+}
+
+.skills-progress {
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 45px;
+}
+
+.skill-item {
+    width: 100%;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.skill-info h3 {
+    color: var(--white);
+    font-size: 16px;
+}
+
+.skill-info span {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background: var(--card);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    display: block;
+    width: var(--progress);
+    height: 100%;
+    background: linear-gradient(90deg, var(--purple), var(--blue));
+    border-radius: 20px;
+    animation: skillLoad 1.5s ease;
+}
+
+@keyframes skillLoad {
+    from {
+        width: 0;
+    }
+    to {
+        width: var(--progress);
+    }
+}
+
+@media (max-width: 700px) {
+    .skills-progress {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
