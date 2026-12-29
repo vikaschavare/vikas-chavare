@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">Vikas Chavare closing signature</title>
+  <desc id="desc">Closing footer: learn, build and grow; available for opportunities.</desc>
+  <style>
+    text{font-family:Arial,sans-serif}.grow{animation:grow 6s ease-in-out infinite}@keyframes grow{50%{transform:translateX(12px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1200" height="180" rx="26" fill="#EEF2F8" stroke="#D7DEEA" stroke-width="2"/>
+  <text x="56" y="76" fill="#5F6B7C" font-size="22" letter-spacing="4">LEARN • BUILD • GROW</text>
+  <text x="56" y="126" fill="#172033" font-size="44" font-weight="700">Let's build something useful.</text>
+  <g class="grow" fill="none" stroke="#6D55D9" stroke-width="3"><path d="M850 90H980L1010 60H1128"/><circle cx="850" cy="90" r="10" fill="#087FA6" stroke="none"/><circle cx="1128" cy="60" r="10" fill="#6D55D9" stroke="none"/></g>
+  <text x="850" y="128" fill="#5F6B7C" font-size="22" letter-spacing="2">AVAILABLE FOR OPPORTUNITIES</text>
+</svg>

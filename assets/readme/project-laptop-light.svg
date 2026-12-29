@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Laptop Price Prediction project card</title>
+  <desc id="desc">Estimates laptop prices using product features; built with Python, machine learning and Flask.</desc>
+  <style>
+    text{font-family:Arial,sans-serif}.bar{animation:grow 5s ease-in-out infinite}.float{animation:float 6s ease-in-out infinite}
+    @keyframes grow{50%{transform:scaleY(.82)}}@keyframes float{50%{transform:translateY(-7px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="900" height="520" rx="26" fill="#FFFFFF" stroke="#D7DEEA" stroke-width="2"/>
+  <text x="48" y="66" fill="#087FA6" font-size="14" letter-spacing="4">PROJECT 03</text>
+  <text x="48" y="118" fill="#172033" font-size="46" font-weight="700">Laptop Price</text>
+  <text x="48" y="160" fill="#172033" font-size="46" font-weight="700">Prediction</text>
+  <text x="48" y="205" fill="#3E4A5E" font-size="38">Estimates laptop prices</text>
+  <text x="48" y="232" fill="#3E4A5E" font-size="38">using product features.</text>
+  <g fill="none" stroke="#D7DEEA" stroke-width="2"><path d="M48 282H852M48 338H852M48 394H852"/></g>
+  <g fill="#5F6B7C" font-size="30" letter-spacing="1"><text x="48" y="432">PYTHON</text><text x="280" y="432">MACHINE LEARNING</text><text x="650" y="432">FLASK</text></g>
+  <g class="float" transform="translate(620 90)">
+    <rect x="0" y="0" width="210" height="126" rx="14" fill="#F7F9FC" stroke="#6D55D9" stroke-width="3"/>
+    <rect x="18" y="18" width="174" height="90" rx="8" fill="#EEF2F8"/>
+    <g class="bar" fill="#087FA6" transform-origin="105px 108px"><rect x="42" y="70" width="18" height="28"/><rect x="72" y="56" width="18" height="42"/><rect x="102" y="40" width="18" height="58"/><rect x="132" y="24" width="18" height="74"/></g>
+    <path d="M-24 140H234L210 164H0Z" fill="#D7DEEA"/>
+  </g>
+</svg>

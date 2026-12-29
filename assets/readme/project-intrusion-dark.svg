@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Intrusion Detection System using SVM project card</title>
+  <desc id="desc">Identifies network activities using an SVM model; built with Python, SVM and Flask.</desc>
+  <style>
+    text{font-family:Arial,sans-serif}.scan{animation:scan 5s ease-in-out infinite}.pulse{animation:pulse 3.5s ease-in-out infinite}
+    @keyframes scan{50%{transform:translateX(24px)}}@keyframes pulse{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="900" height="520" rx="26" fill="#131E35" stroke="#24324B" stroke-width="2"/>
+  <text x="48" y="66" fill="#38BDF8" font-size="14" letter-spacing="4">PROJECT 02</text>
+  <text x="48" y="118" fill="#F1F5F9" font-size="46" font-weight="700">Intrusion Detection</text>
+  <text x="48" y="160" fill="#F1F5F9" font-size="46" font-weight="700">System using SVM</text>
+  <text x="48" y="205" fill="#CBD5E1" font-size="38">Identifies network activity</text>
+  <text x="48" y="232" fill="#CBD5E1" font-size="38">using an SVM model.</text>
+  <g fill="none" stroke="#24324B" stroke-width="2"><path d="M48 282H852M48 338H852M48 394H852"/></g>
+  <g fill="#8493AA" font-size="30" letter-spacing="1"><text x="48" y="432">PYTHON</text><text x="230" y="432">SVM</text><text x="390" y="432">FLASK</text></g>
+  <g transform="translate(610 72)">
+    <circle cx="90" cy="100" r="72" fill="none" stroke="#24324B" stroke-width="3"/>
+    <circle cx="90" cy="100" r="48" fill="none" stroke="#8B5CF6" stroke-width="3" opacity=".65"/>
+    <g class="pulse" fill="#38BDF8">
+      <circle cx="90" cy="28" r="9"/><circle cx="90" cy="172" r="9"/><circle cx="18" cy="100" r="9"/><circle cx="162" cy="100" r="9"/>
+    </g>
+    <g class="scan">
+      <path d="M90 100L145 45" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="90" cy="100" r="14" fill="#8B5CF6"/>
+    </g>
+  </g>
+</svg>

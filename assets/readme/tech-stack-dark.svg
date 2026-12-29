@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Vikas Chavare technical skills</title>
+  <desc id="desc">Circuit Garden skill map grouping HTML and CSS as web foundations, Python and Java as programming, and AI and machine learning and data analysis as applied learning.</desc>
+  <style>
+    text{font-family:Arial,sans-serif}.node{animation:float 5s ease-in-out infinite}.node2{animation:float 6s ease-in-out infinite reverse}
+    @keyframes float{50%{transform:translateY(-7px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1200" height="520" rx="26" fill="#080D1A"/>
+  <text x="56" y="68" fill="#38BDF8" font-size="14" letter-spacing="4">TECHNICAL GROWTH MAP</text>
+  <text x="56" y="112" fill="#F1F5F9" font-size="40" font-weight="700">Skills as connected roots</text>
+  <g fill="none" stroke="#24324B" stroke-width="3">
+    <path d="M600 260L330 158M600 260L870 158M600 260L330 366M600 260L870 366"/>
+  </g>
+  <g class="node">
+    <rect x="120" y="106" width="420" height="104" rx="18" fill="#131E35" stroke="#8B5CF6" stroke-width="2"/>
+    <text x="150" y="146" fill="#8493AA" font-size="20" letter-spacing="3">WEB FOUNDATIONS</text>
+    <text x="150" y="184" fill="#F1F5F9" font-size="40" font-weight="700">HTML  /  CSS</text>
+  </g>
+  <g class="node2">
+    <rect x="660" y="106" width="420" height="104" rx="18" fill="#131E35" stroke="#38BDF8" stroke-width="2"/>
+    <text x="690" y="146" fill="#8493AA" font-size="20" letter-spacing="3">PROGRAMMING</text>
+    <text x="690" y="184" fill="#F1F5F9" font-size="40" font-weight="700">Python  /  Java</text>
+  </g>
+  <g class="node2">
+    <rect x="120" y="314" width="420" height="104" rx="18" fill="#131E35" stroke="#38BDF8" stroke-width="2"/>
+    <text x="150" y="354" fill="#8493AA" font-size="20" letter-spacing="3">APPLIED LEARNING</text>
+    <text x="150" y="392" fill="#F1F5F9" font-size="40" font-weight="700">AI &amp; ML</text>
+  </g>
+  <g class="node">
+    <rect x="660" y="314" width="420" height="104" rx="18" fill="#131E35" stroke="#8B5CF6" stroke-width="2"/>
+    <text x="690" y="354" fill="#8493AA" font-size="20" letter-spacing="3">DATA PRACTICE</text>
+    <text x="690" y="392" fill="#F1F5F9" font-size="40" font-weight="700">Data Analysis</text>
+  </g>
+  <circle cx="600" cy="260" r="82" fill="#131E35" stroke="#24324B" stroke-width="3"/>
+  <circle cx="600" cy="260" r="58" fill="#080D1A" stroke="#8B5CF6" stroke-width="3"/>
+  <text x="600" y="254" text-anchor="middle" fill="#F1F5F9" font-size="22" font-weight="700">BUILD</text>
+  <text x="600" y="280" text-anchor="middle" fill="#38BDF8" font-size="15" letter-spacing="2">GROW</text>
+</svg>

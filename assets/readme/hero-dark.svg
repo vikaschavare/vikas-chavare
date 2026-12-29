@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Vikas Chavare — Software Engineer in Progress</title>
+  <desc id="desc">Dark Circuit Garden banner for Vikas Chavare, a Diploma Computer Science Engineering student learning software development, Python, and AI and machine learning.</desc>
+  <style>
+    text{font-family:Arial,sans-serif}
+    .orbit{transform-origin:930px 204px;animation:orbit 18s linear infinite}
+    .pulse{animation:pulse 4s ease-in-out infinite}
+    .drift{animation:drift 6s ease-in-out infinite}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @keyframes pulse{50%{opacity:.45;transform:scale(.96)}}
+    @keyframes drift{50%{transform:translateY(-8px)}}
+    @media (prefers-reduced-motion:reduce){.orbit,.pulse,.drift{animation:none!important}}
+  </style>
+  <rect width="1200" height="400" rx="28" fill="#080D1A"/>
+  <path d="M0 310C240 270 355 360 580 322S950 250 1200 300V400H0Z" fill="#0D1528"/>
+  <g fill="none" stroke="#24324B" stroke-width="1" opacity=".65">
+    <path d="M24 56H1176M24 112H1176M24 168H1176M24 224H1176M24 280H1176M24 336H1176"/>
+    <path d="M80 24V376M160 24V376M240 24V376M320 24V376M400 24V376M480 24V376M560 24V376M640 24V376M720 24V376M800 24V376M880 24V376M960 24V376M1040 24V376M1120 24V376"/>
+  </g>
+  <g fill="#8493AA" font-size="22" letter-spacing="3">
+    <text x="64" y="78">HELLO, I'M</text>
+  </g>
+  <text x="64" y="150" fill="#F1F5F9" font-size="58" font-weight="700">VIKAS</text>
+  <text x="64" y="211" fill="#8B5CF6" font-size="58" font-weight="700">CHAVARE</text>
+  <text x="66" y="251" fill="#38BDF8" font-size="36" font-weight="700" letter-spacing="1">SOFTWARE ENGINEER IN PROGRESS</text>
+  <text x="66" y="286" fill="#CBD5E1" font-size="34">Diploma CSE student building practical software</text>
+  <text x="66" y="311" fill="#CBD5E1" font-size="34">and growing through Python, AI &amp; ML.</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M760 204H840L878 166H1042" stroke="#24324B" stroke-width="3"/>
+    <path d="M760 204H838L878 244H1042" stroke="#24324B" stroke-width="3"/>
+    <path d="M930 204V82H1052" stroke="#24324B" stroke-width="3"/>
+    <path d="M930 204V326H1052" stroke="#24324B" stroke-width="3"/>
+    <circle cx="930" cy="204" r="88" stroke="#8B5CF6" stroke-width="2" opacity=".45"/>
+    <circle cx="930" cy="204" r="56" stroke="#38BDF8" stroke-width="2" opacity=".55"/>
+  </g>
+  <g class="orbit" fill="none">
+    <circle cx="930" cy="116" r="7" fill="#38BDF8"/>
+    <circle cx="930" cy="292" r="7" fill="#8B5CF6"/>
+  </g>
+  <g class="pulse">
+    <circle cx="930" cy="204" r="28" fill="#131E35" stroke="#8B5CF6" stroke-width="3"/>
+    <text x="930" y="214" text-anchor="middle" fill="#F1F5F9" font-size="24" font-weight="700">VC</text>
+  </g>
+  <g class="drift" fill="#38BDF8">
+    <circle cx="1042" cy="166" r="6"/>
+    <circle cx="1042" cy="244" r="6"/>
+  </g>
+  <g fill="#8493AA" font-size="12" letter-spacing="2">
+    <text x="1058" y="170">LEARN</text>
+    <text x="1058" y="248">BUILD</text>
+  </g>
+</svg>

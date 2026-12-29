@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Solar Power Generation Prediction project card</title>
+  <desc id="desc">Predicts solar power generation using temperature and irradiance values; built with Python, machine learning and Flask.</desc>
+  <style>
+    text{font-family:Arial,sans-serif}.ray{animation:ray 5s ease-in-out infinite}.node{animation:node 4s ease-in-out infinite}
+    @keyframes ray{50%{opacity:.35}}@keyframes node{50%{transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="900" height="520" rx="26" fill="#131E35" stroke="#24324B" stroke-width="2"/>
+  <text x="48" y="66" fill="#38BDF8" font-size="14" letter-spacing="4">PROJECT 01</text>
+  <text x="48" y="118" fill="#F1F5F9" font-size="46" font-weight="700">Solar Power</text>
+  <text x="48" y="160" fill="#F1F5F9" font-size="46" font-weight="700">Generation Prediction</text>
+  <text x="48" y="205" fill="#CBD5E1" font-size="38">Predicts generation from</text>
+  <text x="48" y="232" fill="#CBD5E1" font-size="38">temperature and irradiance.</text>
+  <g fill="none" stroke="#24324B" stroke-width="2">
+    <path d="M48 282H852M48 338H852M48 394H852"/>
+  </g>
+  <g fill="#8493AA" font-size="30" letter-spacing="1">
+    <text x="48" y="432">PYTHON</text><text x="280" y="432">MACHINE LEARNING</text><text x="650" y="432">FLASK</text>
+  </g>
+  <g transform="translate(600 55)">
+    <circle cx="95" cy="95" r="58" fill="#8B5CF6" opacity=".18"/>
+    <circle cx="95" cy="95" r="34" fill="#8B5CF6"/>
+    <g class="ray" stroke="#38BDF8" stroke-width="5" stroke-linecap="round">
+      <path d="M95 24V4M95 186V166M24 95H4M186 95H166M45 45L31 31M159 159L145 145M45 145L31 159M159 31L145 45"/>
+    </g>
+    <g class="node">
+      <path d="M28 178H162L146 242H44Z" fill="#080D1A" stroke="#38BDF8" stroke-width="3"/>
+      <path d="M55 204H135M62 222H128" stroke="#8493AA" stroke-width="4"/>
+      <circle cx="95" cy="178" r="8" fill="#38BDF8"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-labelledby="title">
+  <title id="title">Circuit Garden section divider</title>
+  <style>.pulse{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <path d="M0 14H520L545 4H655L680 14H1200" fill="none" stroke="#D7DEEA" stroke-width="2"/>
+  <g class="pulse" fill="#087FA6"><circle cx="545" cy="4" r="4"/><circle cx="655" cy="4" r="4"/></g>
+</svg>
