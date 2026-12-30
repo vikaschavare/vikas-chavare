@@ -218,3 +218,48 @@ console.log(
 );
 
 console.log("Software Engineer in Progress.");
+
+// Typing Animation
+
+const typingText = document.getElementById("typing-text");
+
+const words = [
+    "Software Engineer in Progress",
+    "Python Developer",
+    "AI & ML Enthusiast",
+    "Future Software Engineer"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+function typeAnimation() {
+    const currentWord = words[wordIndex];
+
+    typingText.textContent = currentWord.substring(0, charIndex);
+
+    if (!isDeleting && charIndex < currentWord.length) {
+        charIndex++;
+        setTimeout(typeAnimation, 90);
+    } 
+    else if (isDeleting && charIndex > 0) {
+        charIndex--;
+        setTimeout(typeAnimation, 45);
+    } 
+    else {
+        isDeleting = !isDeleting;
+
+        if (!isDeleting) {
+            wordIndex = (wordIndex + 1) % words.length;
+            setTimeout(typeAnimation, 400);
+        } 
+        else {
+            setTimeout(typeAnimation, 1500);
+        }
+    }
+}
+
+if (typingText) {
+    typeAnimation();
+}

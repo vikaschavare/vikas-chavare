@@ -1259,3 +1259,48 @@ button {
         gap: 25px;
     }
 }
+
+.animated-text {
+    font-family: var(--heading);
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--blue);
+    margin-top: 15px;
+    min-height: 40px;
+}
+
+.cursor {
+    color: var(--purple);
+    animation: blinkCursor 0.7s infinite;
+}
+
+@keyframes blinkCursor {
+    50% {
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .animated-text {
+        font-size: 19px;
+    }
+}
+
+.animated-text {
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--blue);
+    margin-top: 15px;
+    min-height: 40px;
+}
+
+.cursor {
+    color: var(--purple);
+    animation: blinkCursor 0.7s infinite;
+}
+
+@keyframes blinkCursor {
+    50% {
+        opacity: 0;
+    }
+}
