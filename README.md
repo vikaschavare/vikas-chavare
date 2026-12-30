@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
-  <img src="assets/readme/hero-light.svg" alt="Vikas Chavare, Software Engineer in Progress. Diploma CSE student building practical software and growing through Python, AI and ML." width="1200">
+  <img src="assets/readme/hero-light.svg" alt="Vikas Chavare, Software Engineer in Progress. Diploma CSEE student building practical software and growing through Python, AI and ML." width="1200">
 </picture>
 
 <div align="center">
