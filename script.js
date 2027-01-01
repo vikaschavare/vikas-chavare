@@ -50,7 +50,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 // 4. SCROLL REVEAL ANIMATION
 
 const revealElements = document.querySelectorAll(
-    ".section-heading, .about-box, .skill-card, .project-card, .education-card, .contact-box"
+    ".section-heading, .about-box, .skill-card, .certificate-card, .project-card, .education-card, .contact-box"
 );
 
 if ("IntersectionObserver" in window) {
